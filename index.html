@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>StorySoc — Học xã hội qua truyện</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Audio (put music.mp3 in same folder) -->
+  <audio id="bgm" loop>
+    <source src="music.mp3" type="audio/mp3" />
+    Trình duyệt không hỗ trợ thẻ audio.
+  </audio>
+  <button id="musicToggle" class="music-toggle" aria-pressed="false">🔊 Bật nhạc</button>
+
+  <header class="site-header">
+    <div class="logo">🌟 StorySoc</div>
+    <div class="tag">Học xã hội qua truyện — Katty • Milu • Poco</div>
+  </header>
+
+  <div class="container">
+    <aside class="sidebar">
+      <h3>Danh sách truyện</h3>
+      <nav id="storyList" class="story-list" aria-label="Danh sách truyện"></nav>
+      <p class="hint">Chọn truyện → đọc từng chương → xem bài học cuối chương.</p>
+    </aside>
+
+    <main class="reader" role="main">
+      <div class="top-row">
+        <div id="storyTitle" class="story-title">Chọn truyện để bắt đầu</div>
+        <div id="chapterCounter" class="chapter-counter"></div>
+      </div>
+
+      <section class="stage">
+        <div id="illustration" class="illustration" aria-hidden="true">🐾</div>
+
+        <article class="card">
+          <h4 id="chapterTitle" class="chapter-title"></h4>
+          <div id="textBox" class="text-box">
+            <div id="textContent" class="text-content"></div>
+          </div>
+
+          <div class="nav">
+            <button id="prevBtn" class="btn" aria-label="Chương trước">⟵ Trước</button>
+            <button id="nextBtn" class="btn primary" aria-label="Chương tiếp theo">Tiếp →</button>
+          </div>
+
+          <div id="lessonBox" class="lesson-box" aria-live="polite"></div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <footer class="site-footer">
+    <small>Thiết kế cho dự án Sáng tạo trẻ — Bạn có thể chỉnh sửa nội dung trong script.js</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
